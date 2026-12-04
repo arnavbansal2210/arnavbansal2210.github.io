@@ -1,133 +1,204 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Arnav Bansal</title>
-  <meta name="description" content="Arnav Bansal — high school student in Monroe Township, NJ, interested in science, healthcare and community service." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f766e'/><text x='50' y='68' font-size='52' font-family='Georgia,serif' text-anchor='middle' fill='white'>AB</text></svg>" />
+  <meta name="description" content="Arnav Bansal: high school student researcher in Monroe Township, NJ. Research, robotics and service, on the way to medicine." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Arnav Bansal" />
+  <meta property="og:description" content="Research, robotics and service, on the way to medicine." />
+  <meta property="og:url" content="https://arnavbansal2210.github.io/" />
+  <meta property="og:image" content="https://arnavbansal2210.github.io/images/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <script>(function(){var d=document.documentElement;try{var t=localStorage.getItem('theme');d.dataset.theme=t||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}d.classList.add('js')})();</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="page">
-    <header class="top">
-      <a href="index.html" class="name">Arnav Bansal</a>
-      <nav>
-        <a href="index.html" class="active">Home</a>
-        <a href="research.html">Research</a>
-        <a href="blog.html">Blog</a>
-        <a href="media.html">Media</a>
-      </nav>
-    </header>
+  <header class="site-nav">
+    <div class="wrap">
+      <a href="index.html" class="brand">Arnav Bansal</a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="writing.html">Writing &amp; Media</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="icon-btn theme-toggle" type="button" aria-label="Switch theme">
+            <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+            <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          </button>
+          <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
 
-    <main>
-      <section class="intro">
-        <!-- To use a photo: replace the div below with <img class="avatar" src="images/arnav.jpg" alt="Arnav Bansal" /> -->
-        <div class="avatar">AB</div>
-        <h1>Hi, I'm Arnav.</h1>
-        <p>
-          I'm a high school student at Monroe Township High School in New Jersey, interested in
-          science, healthcare and community service. I hope to go into medicine.
+  <main class="wrap">
+    <!-- HERO. To add a photo: put it at images/arnav.jpg, add class "has-photo" to the section below,
+         and un-comment the <figure> at the bottom of it. -->
+    <section class="hero">
+      <div>
+        <span class="status-chip"><span class="pulse" aria-hidden="true"></span><strong>Currently:</strong> researching knee re-injury</span>
+        <h1 class="display">Hi, I'm <em>Arnav.</em></h1>
+        <svg class="ecg" viewBox="0 0 560 56" aria-hidden="true">
+          <path pathLength="1" d="M2 32 H220 l12 -5 l10 5 h12 l7 10 l12 -38 l12 48 l9 -18 h16 l12 -7 l12 7 H558" />
+        </svg>
+        <p class="lead">
+          I'm a high school student at Monroe Township High School heading toward <strong>medicine</strong>.
+          I research <strong>why knee injuries come back</strong>, shadow at a <strong>physical therapy clinic</strong>,
+          program and drive for robotics team <strong>96138X</strong>, and I'm working toward <strong>Eagle Scout</strong>.
         </p>
-        <p>
-          Right now I'm researching why knee problems keep coming back after surgery and rehab,
-          shadowing at a physical therapy clinic, programming and driving for my robotics team,
-          and working toward Eagle Scout.
-        </p>
-        <p class="links">
-          <a href="research.html">My research →</a>
-          <a href="blog.html">Read the blog →</a>
-        </p>
-      </section>
+        <div class="actions">
+          <a href="research.html" class="btn btn-solid">My research <span class="arr">→</span></a>
+          <a href="writing.html" class="btn btn-outline">Writing &amp; media <span class="arr">→</span></a>
+        </div>
+      </div>
+      <!-- <figure class="hero-photo"><img src="images/arnav.jpg" alt="Arnav Bansal" /></figure> -->
+    </section>
 
-      <section id="experience">
-        <h2>Experience</h2>
+    <ul class="stats" aria-label="Highlights">
+      <li class="stat" data-reveal><span class="stat-num award">Top 3</span><span class="stat-label">SNHS Science Fair, for a co-authored research paper</span></li>
+      <li class="stat" data-reveal><span class="stat-num">Life Scout</span><span class="stat-label">one rank from Eagle Scout</span></li>
+      <li class="stat" data-reveal><span class="stat-num">260<small>+</small></span><span class="stat-label">volunteer hours</span></li>
+      <li class="stat" data-reveal><span class="stat-num">State</span><span class="stat-label">HOSA–Future Health Professionals, advanced from regionals to compete at state</span></li>
+    </ul>
 
-        <div class="item">
-          <div class="item-head">
+    <section class="section" id="experience">
+      <div class="rail">
+        <h2 class="label">Experience</h2>
+        <span class="rail-note">2022 – now</span>
+      </div>
+      <div class="content">
+        <div class="filters" role="group" aria-label="Filter experience">
+          <button class="filter" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter" type="button" data-filter="research" aria-pressed="false">Research</button>
+          <button class="filter" type="button" data-filter="clinical" aria-pressed="false">Clinical</button>
+          <button class="filter" type="button" data-filter="leadership" aria-pressed="false">Leadership</button>
+          <button class="filter" type="button" data-filter="service" aria-pressed="false">Service</button>
+        </div>
+
+        <ol class="timeline">
+          <li class="tl-item current" data-cat="leadership" data-reveal>
+            <div class="tl-meta">2026 – now</div>
             <h3>MTHS Robotics</h3>
-            <span class="date">2026 – now</span>
-          </div>
-          <ul class="points">
-            <li><strong>Programmer &amp; Driver, 96138X Monroe Reflex.</strong> I code our competition robot in C++ for VEX V5, help with game strategy, and drive it in matches.</li>
-            <li><strong>Director of Engineering &amp; Training.</strong> I train new members. I helped interview about 50 applicants for the Shadowing Team, chose the top 14, and taught them every week before they joined competition teams.</li>
-            <li>Before that, I was on the Shadowing Team for Monroe Alchemy, a team that competed at VEX Worlds.</li>
-          </ul>
-        </div>
+            <p class="org">Team 96138X, Monroe Reflex</p>
+            <ul class="points">
+              <li><strong>Programmer &amp; driver.</strong> I code our competition robot in C++ for VEX V5, help with game strategy, and drive it in matches.</li>
+              <li><strong>Director of Engineering &amp; Training.</strong> I train new members. I helped interview about 50 applicants for the Shadowing Team, chose the top 14, and taught them every week before they joined competition teams.</li>
+              <li>Before that, I was on the Shadowing Team for Monroe Alchemy, a team that competed at VEX Worlds.</li>
+            </ul>
+          </li>
 
-        <div class="item">
-          <div class="item-head">
+          <li class="tl-item current" data-cat="research leadership service" data-reveal>
+            <div class="tl-meta">2026 – now</div>
             <h3>Science National Honor Society</h3>
-            <span class="date">2026 – now</span>
+            <p class="org">Director of Community Engagement</p>
+            <ul class="points">
+              <li><strong>Community programs.</strong> I organize events like monthly STEM tables at the Monroe Township Public Library. Each month has a theme, and kids learn about it through hands-on activities.</li>
+              <li><strong>Research paper, Top 3 at the SNHS Science Fair.</strong> Co-authored a 37-page paper on how break structures affect cognitive fatigue. <a class="link" href="research.html">See the research <span class="arr">→</span></a></li>
+            </ul>
+          </li>
+
+          <li class="tl-item current" data-cat="clinical" data-reveal>
+            <div class="tl-meta">2026 – now</div>
+            <h3>Shadowing Student</h3>
+            <p class="org">Strive Physical Therapy</p>
+            <p>Observing how therapists assess patients and choose exercises, and when conservative treatment is preferred over surgery.</p>
+          </li>
+
+          <li class="tl-item upcoming" data-cat="clinical service" data-reveal>
+            <div class="tl-meta"><span class="badge soon">Starting soon</span></div>
+            <h3>EMT Cadet</h3>
+            <p class="org">Sayreville Emergency Squad</p>
+            <p>Accepted into the cadet program.</p>
+          </li>
+
+          <li class="tl-item current" data-cat="leadership service" data-reveal>
+            <div class="tl-meta">2022 – now</div>
+            <h3>Life Scout</h3>
+            <p class="org">Scouting America</p>
+            <p>Working toward Eagle Scout. I've served as Assistant Patrol Leader, Troop Guide, Outdoor Ethics Guide and Patrol Leader.</p>
+          </li>
+
+          <li class="tl-item current" data-cat="service" data-reveal>
+            <div class="tl-meta">2024 – now</div>
+            <h3>Volunteer</h3>
+            <p class="org">American Red Cross</p>
+            <p>40+ hours at blood drives and disaster relief events.</p>
+          </li>
+        </ol>
+
+        <div class="more">
+          <button class="more-toggle" type="button" aria-expanded="false" aria-controls="more-panel">
+            <span class="plus" aria-hidden="true">+</span><span class="txt">More volunteering &amp; activities</span>
+          </button>
+          <div class="collapse" id="more-panel" inert>
+            <div>
+              <h3 class="label sub-label">Volunteer hours</h3>
+              <ul class="hours">
+                <li><span class="who"><strong>Sewa International</strong> <span>· Community Volunteer</span></span><span class="num">100+ h</span><span class="bar"><i style="--w:100%"></i></span></li>
+                <li><span class="who"><strong>Apex Swim Club</strong> <span>· Swim Instructor</span></span><span class="num">50+ h</span><span class="bar"><i style="--w:50%"></i></span></li>
+                <li><span class="who"><strong>CentraState Healthcare</strong> <span>· Dining &amp; Activities Volunteer</span></span><span class="num">40+ h</span><span class="bar"><i style="--w:40%"></i></span></li>
+                <li><span class="who"><strong>Monroe Twp. School District</strong> <span>· Robotics Instructor Assistant</span></span><span class="num">30 h</span><span class="bar"><i style="--w:30%"></i></span></li>
+              </ul>
+              <h3 class="label sub-label">Certifications &amp; memberships</h3>
+              <ul class="chips">
+                <li>Adult CPR/AED <span>· American Red Cross</span></li>
+                <li>HOSA <span>· regional &amp; state competitor</span></li>
+                <li>Varsity Swim Team</li>
+                <li>Math Honor Society</li>
+              </ul>
+            </div>
           </div>
-          <ul class="points">
-            <li><strong>Director of Community Engagement.</strong> I organize community programs, like monthly STEM tables at the Monroe Township Public Library. Each month has a theme, and kids come to learn about it through hands-on activities.</li>
-            <li><strong>Research paper, Top 3 at the SNHS Science Fair.</strong> Co-authored a 37-page paper on how different break structures affect cognitive fatigue. <a href="research.html">More on my research page →</a></li>
-          </ul>
         </div>
+      </div>
+    </section>
 
-        <div class="item">
-          <div class="item-head">
-            <h3>Shadowing Student <span class="org">· Strive Physical Therapy</span></h3>
-            <span class="date">2026 – now</span>
+    <section class="section" id="contact">
+      <div class="rail">
+        <h2 class="label">Contact</h2>
+      </div>
+      <div class="content">
+        <div class="contact-panel" data-reveal>
+          <h2>Let's talk <em>research.</em></h2>
+          <p>I'm always glad to hear about research, clinical or volunteer opportunities, or just to talk science.</p>
+          <div class="actions">
+            <button class="btn btn-solid" type="button" data-copy="arnav.bansal22@gmail.com" data-status="copy-status">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              arnav.bansal22@gmail.com
+            </button>
+            <a class="btn btn-outline" href="https://www.linkedin.com/in/arnav-bansal-2595b3349/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              LinkedIn
+            </a>
+            <span class="copied" id="copy-status" role="status" aria-live="polite"></span>
           </div>
-          <p>Observing how therapists assess patients and choose exercises, and when conservative treatment is preferred over surgery.</p>
         </div>
+      </div>
+    </section>
+  </main>
 
-        <div class="item">
-          <div class="item-head">
-            <h3>EMT Cadet <span class="org">· Sayreville Emergency Squad</span></h3>
-            <span class="date">Accepted</span>
-          </div>
-          <p>Accepted into the cadet program, which hasn't started yet.</p>
-        </div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Arnav Bansal</span>
+      <nav aria-label="Elsewhere">
+        <a href="mailto:arnav.bansal22@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/arnav-bansal-2595b3349/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://medium.com/@arnav.bansal22" target="_blank" rel="noopener">Medium</a>
+      </nav>
+    </div>
+  </footer>
 
-        <div class="item">
-          <div class="item-head">
-            <h3>Life Scout <span class="org">· Scouting America</span></h3>
-            <span class="date">2022 – now</span>
-          </div>
-          <p>Working toward Eagle Scout. I've served as Assistant Patrol Leader, Troop Guide, Outdoor Ethics Guide and Patrol Leader.</p>
-        </div>
-
-        <div class="item">
-          <div class="item-head">
-            <h3>Volunteer <span class="org">· American Red Cross</span></h3>
-            <span class="date">2024 – now</span>
-          </div>
-          <p>40+ hours at blood drives and disaster relief events.</p>
-        </div>
-
-        <details class="more">
-          <summary>More volunteering &amp; activities</summary>
-          <ul class="simple">
-            <li><span><strong>Community Volunteer</strong> · Sewa International</span> <span class="date">100+ hours</span></li>
-            <li><span><strong>Swim Instructor</strong> · Apex Swim Club</span> <span class="date">50+ hours</span></li>
-            <li><span><strong>Dining &amp; Activities Volunteer</strong> · CentraState Healthcare</span> <span class="date">40+ hours</span></li>
-            <li><span><strong>Robotics Instructor Assistant</strong> · Monroe Twp. School District</span> <span class="date">30 hours</span></li>
-            <li><span><strong>HOSA</strong> · competed at regional and state levels</span></li>
-            <li><span><strong>Varsity Swim Team</strong> · Monroe Township High School</span></li>
-            <li><span><strong>Math Honor Society</strong> · member</span></li>
-            <li><span><strong>Adult CPR/AED</strong> · certified by the American Red Cross</span></li>
-          </ul>
-        </details>
-      </section>
-
-      <section id="contact">
-        <h2>Contact</h2>
-        <p>I'd love to hear from you, especially about research or healthcare opportunities.</p>
-        <p class="links">
-          <a href="mailto:arnav.bansal22@gmail.com">Email</a>
-          <a href="https://www.linkedin.com/in/arnav-bansal-2595b3349/" target="_blank" rel="noopener">LinkedIn</a>
-        </p>
-      </section>
-    </main>
-
-    <footer>© <span id="year"></span> Arnav Bansal</footer>
-  </div>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="main.js"></script>
 </body>
 </html>
