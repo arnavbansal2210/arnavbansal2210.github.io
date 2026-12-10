@@ -369,7 +369,7 @@ a:hover .arr, button:hover .arr { transform: translateX(3px); }
 .tags { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin-top: auto; padding-top: 8px; }
 .tags li { font-family: var(--mono); font-size: .8125rem; padding: 2px 8px; border-radius: 6px; background: var(--surface-2); color: var(--muted); }
 
-.platforms { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.platforms { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 16px; }
 .platform {
   display: flex; align-items: center; gap: 16px; padding: 22px; border-radius: 16px;
   background: var(--surface); border: 1px solid var(--line); color: var(--text);
@@ -378,13 +378,37 @@ a:hover .arr, button:hover .arr { transform: translateX(3px); }
 .platform .p-icon svg { width: 22px; height: 22px; }
 .platform strong { display: block; font-weight: 600; }
 .platform .handle { font-size: var(--fs-14); color: var(--muted); }
-.platform .badge { margin-left: auto; }
+.platform .badge, .platform .follow { margin-left: auto; }
+.platform .follow { font-size: var(--fs-14); font-weight: 600; color: var(--accent); white-space: nowrap; }
 a.platform { transition: border-color .2s, background-color .2s; }
 a.platform.yt:hover { border-color: #FF0033; background: color-mix(in srgb, #FF0033 8%, var(--surface)); }
 a.platform.yt:hover .p-icon { color: #FF0033; }
 a.platform.ig:hover { border-color: #E1306C; background: color-mix(in srgb, #E1306C 8%, var(--surface)); }
 a.platform.ig:hover .p-icon { color: #E1306C; }
 .videos { margin-top: 20px; }
+.reels { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; margin-top: 16px; }
+.reel-card {
+  position: relative; display: flex; flex-direction: column; justify-content: flex-end; gap: 4px;
+  aspect-ratio: 9 / 14; padding: 18px; border-radius: 16px; overflow: hidden; color: var(--text);
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(circle at 30% 20%, color-mix(in srgb, #E1306C 28%, transparent), transparent 60%),
+    radial-gradient(circle at 80% 70%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 55%),
+    var(--surface);
+  transition: border-color .2s, transform .2s;
+}
+.reel-card:hover { border-color: #E1306C; transform: translateY(-2px); }
+.reel-play {
+  position: absolute; top: 50%; left: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px;
+  display: grid; place-items: center; border-radius: 50%;
+  background: color-mix(in srgb, var(--bg) 55%, transparent); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  border: 1px solid color-mix(in srgb, var(--text) 25%, transparent);
+  transition: transform .2s;
+}
+.reel-play svg { width: 22px; height: 22px; margin-left: 3px; }
+.reel-card:hover .reel-play { transform: scale(1.08); }
+.reel-meta { font-family: var(--mono); font-size: .8125rem; color: var(--muted); }
+.reel-title { font-weight: 600; font-size: var(--fs-14); }
 .video { position: relative; aspect-ratio: 16 / 9; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; border-radius: 16px; }
 
