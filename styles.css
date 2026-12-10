@@ -398,6 +398,17 @@ a.platform.ig:hover .p-icon { color: #E1306C; }
   transition: border-color .2s, transform .2s;
 }
 .reel-card:hover { border-color: #E1306C; transform: translateY(-2px); }
+.reel-card:has(.reel-cover) { aspect-ratio: 9 / 16; }
+.reel-cover { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; transition: transform .4s ease; }
+.reel-card:hover .reel-cover { transform: scale(1.03); }
+.reel-card:has(.reel-cover)::after {
+  content: ""; position: absolute; inset: 0; z-index: 0; pointer-events: none;
+  background: linear-gradient(to top, rgba(11, 18, 32, .92) 0%, rgba(11, 18, 32, .55) 22%, transparent 45%);
+}
+.reel-card > span { position: relative; z-index: 1; }
+.reel-card .reel-play { position: absolute; z-index: 1; }
+.reel-card:has(.reel-cover) .reel-meta { color: rgba(232, 236, 244, .75); }
+.reel-card:has(.reel-cover) .reel-title { color: #E8ECF4; }
 .reel-play {
   position: absolute; top: 50%; left: 50%; width: 56px; height: 56px; margin: -28px 0 0 -28px;
   display: grid; place-items: center; border-radius: 50%;
